@@ -10,7 +10,6 @@
     p {
       font-size: 1.1rem;
     }
-
 }
 
 /* nav .Menu{
@@ -32,35 +31,31 @@
     padding: 0 1rem 0 0;
   }
 } */
-
-
-
-.MenuItem {
+/* .MenuItem {
   font-size: 1.3rem;
   color: var(--brunPrincipal);
   position: relative;
   display: inline-block;
   cursor: pointer;
   transition: 0.3s color;
-}
 
-.MenuItem::after {
-  content: '';
-  position: absolute;
-  width: 100%;
-  height: 3px;
-  background: linear-gradient(to right, var(--orangeAccent), var(--bleuAccent));
-  bottom: -5px;
-  left: 0;
-  transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 0.3s ease-out;
-}
-
-.MenuItem:hover::after {
-  transform: scaleX(1);
-}
-
+  .MenuItem::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(to right, var(--orangeAccent), var(--bleuAccent));
+    bottom: -5px;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease-out;
+  }
+  
+  .MenuItem:hover::after {
+    transform: scaleX(1);
+  }
+} */
 
 .BubbleText {
   margin: 0;
@@ -89,8 +84,6 @@
         color: #fc6436;
     }
 }
-
-
 
 .FlechePlus {
   color: var(--brunPrincipal);

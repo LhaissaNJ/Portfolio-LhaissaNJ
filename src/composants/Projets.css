@@ -15,7 +15,7 @@
   -ms-overflow-style: none;   
   scrollbar-width: none;
   
-    .ProjetCarte {
+  .ProjetCarte {
     min-width: 25rem;
     height: 25rem;
     background: var(--BeigeClairBackground, #f7f7f7);
@@ -26,65 +26,63 @@
     justify-content: center;
     cursor: pointer;
     }
-    
+
   .ProjetCarte:hover { }
-}
-
-.PopupOverlay {
-  position: fixed;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0,0,0,0.5);
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  animation: fadeInPopup 0.5s;
-}
-@keyframes fadeInPopup {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-.PopupProjet {
-  border: 0.2rem solid var(--bleuAccent);
-  background: #fff;
-  border-radius: 2rem;
-  padding: 2rem 2rem 2rem 2rem;
-  width: 60vw;
-  max-height: 90vh;
-  display: flex;
-  flex-direction: column;
-  animation: popupGrow 0.3s;
-
-@keyframes popupGrow {
-  from { transform: scale(0.95); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
   }
 
-.PopupProjetContent {
-  display: flex;
-  flex-direction: row;
-  gap: 2rem;
-  height: 100%;
-  }
+/************ POPUP ***************/
+  .PopupOverlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInPopup 0.5s;
 
-.PopupProjetMain {
-  flex: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  @keyframes fadeInPopup {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
-
-.PopupProjetDescription {
-  width: 35%;
-  height: 25rem;
-  background: #f2f2f2;
-  border-radius: 1rem;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
+  
+  .PopupProjet {
+    border: 0.2rem solid var(--bleuAccent);
+    background: #fff;
+    border-radius: 2rem;
+    padding: 2rem;
+    width: 60vw;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    animation: popupGrow 0.3s;
+  
+  @keyframes popupGrow {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+    }
+  
+  .PopupProjetContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100%;
+    }
+  
+  .PopupProjetMain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+  
+  .PopupProjetDescription {
+    width: 35%;
+    height: 25rem;
+    background: var(--bleuAccent);
+    border-radius: 1rem;
+    padding: 2rem;
+    }
+    }
   }
-}
 }
 
