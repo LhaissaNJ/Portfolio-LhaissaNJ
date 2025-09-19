@@ -18,13 +18,13 @@ function Hero() {
   return (
     <>
     <div className='SectionHero'>
-      <nav className="Menu">
+      {/* <nav className="Menu">
         <ul>
           <li className="MenuItem">Accueil</li>
           <li className="MenuItem">Projets</li>
           <li className="MenuItem">Contact</li>
         </ul>
-      </nav>
+      </nav> */}
       <div className='HeroContenu'>
         <div className="HeroTextes">
           <h2>Bonjour, je m'appelle</h2> 

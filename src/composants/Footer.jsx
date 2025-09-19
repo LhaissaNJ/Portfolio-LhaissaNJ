@@ -13,13 +13,13 @@ function Footer() {
       </div>
       <div className="Sociaux">
         <a href="https://www.linkedin.com/in/lha%C3%AFssa-nomie-j%C3%A9r%C3%B4me-571839264/">
-          <FaLinkedin style={{ fontSize: 50 }} />
+          <FaLinkedin style={{ fontSize: 60 }} />
         </a>
         <a href="https://www.behance.net/lhassanomiejrme">
-          <FaBehance style={{ fontSize: 50 }} />
+          <FaBehance style={{ fontSize: 60 }} />
         </a>
         <a href="https://github.com/LhaissaNJ">
-          <FaGithub style={{ fontSize: 50 }} />
+          <FaGithub style={{ fontSize: 60 }} />
         </a>
       </div>
     </div>

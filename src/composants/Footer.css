@@ -1,23 +1,28 @@
 
 .SectionFooter {
     height: 15vh;
-    padding: 1rem 0;
     text-align: center;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 0 3rem 0 3rem;
+    margin: 1.5rem 3rem;
 
     .InfosContact {
     text-align: left;
     font-family: "Outfit", sans-serif;
+    
+        p {
+        margin: 1rem 0;
+        font-size: 1.3rem;
+        }
     }
     
     .Sociaux {
-    margin: 1rem 0 1rem 0 ;
+    margin: 1rem 0;
     display: flex;
     justify-content: center;
     gap: 2rem;
+
     }
 
     .Sociaux svg {

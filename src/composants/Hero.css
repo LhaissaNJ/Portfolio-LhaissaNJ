@@ -13,7 +13,7 @@
 
 }
 
-nav .Menu{
+/* nav .Menu{
   width: 100%;
   height: 2rem;
   top: 0;
@@ -23,15 +23,15 @@ nav .Menu{
   justify-content: space-between;
 
   ul {
-    /* font-family: "Outfit", sans-serif;
+    font-family: "Outfit", sans-serif;
     display: flex;
     align-items: center;
     justify-content: flex-end;
     gap: 1.5rem;
     list-style: none;
-    padding: 0 1rem 0 0; */
+    padding: 0 1rem 0 0;
   }
-}
+} */
 
 
 
