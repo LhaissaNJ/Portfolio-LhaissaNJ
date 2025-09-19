@@ -1,36 +1,54 @@
-import { useState } from 'react'
+import { useState, useRef } from 'react'
 import './App.css'
+import Projets from './Projets'
+import Footer from './Footer'
+import Hero from './Hero'
+import {
+  motion,
+  useTransform,
+  useMotionValue,
+  useAnimationFrame
+} from "framer-motion";
+import { wrap } from "@motionone/utils";
+
+function DefilementLogiciels({ children, baseVelocity = 100 }) {
+  const baseX = useMotionValue(0);
+  const x = useTransform(baseX, (v) => `${wrap(-20, -45, v)}%`);
+  const directionFactor = useRef(1);
+
+  useAnimationFrame((t, delta) => {
+
+    let moveBy = directionFactor.current * baseVelocity * (delta / 1000);
+
+    baseX.set(baseX.get() + moveBy);
+  });
+
+  return (
+    <div className="DefilementLogiciels">
+      <motion.div className="scroller" style={{ x }}>
+        <span>{children} </span>
+        <span>{children} </span>
+        <span>{children} </span>
+        <span>{children} </span>
+      </motion.div>
+    </div>
+  );
+}
 
 function App() {
-  return (
-    <>
-      <div>
+  return (<>
+      <Hero />
+      <div className='NomsLogiciels'>
+          <DefilementLogiciels baseVelocity={-2.5}>Photoshop &nbsp; Illustrator &nbsp; Figma &nbsp; Premiere Pro &nbsp; After Effects</DefilementLogiciels>
       </div>
-      {/* Titre */}
-      <h1>Lorem Ipsum</h1>
-      <div className="card">
-        <button>
-          <h3>découvrir plus...</h3>
-        </button>
-      </div>
-      <div>
-        <h2>Contact</h2>
-        <div className="Sociaux">
-          <h3>
-          <a href="https://www.linkedin.com/in/lha%C3%AFssa-nomie-j%C3%A9r%C3%B4me-571839264/">LinkedIn </a>
-          </h3>
-          <h2> | </h2>
-          <h3>
-          <a href="https://www.behance.net/lhassanomiejrme">Behance </a>
-          </h3>
-          <h2> | </h2>
-          <h3>
-          <a href="https://github.com/LhaissaNJ">Github </a>
-        </h3>
+      <Projets />
+        <div className='NomsLogiciels'>
+          <DefilementLogiciels baseVelocity={2.5}>React &nbsp; CSS &nbsp; HTML &nbsp; JavaScript &nbsp; C#  </DefilementLogiciels>
         </div>
-      </div>
+      <Footer />
     </>
   )
 }
+
 
 export default App

@@ -1,33 +1,42 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  max-width: 2180px;
+  /* padding: 2rem; */
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+.NomsLogiciels {
+  background: var(--brunPrincipal);
+  padding: 2rem 0;
+  
+  
+  .DefilementLogiciels {
+  overflow: hidden;
+  letter-spacing: -2px;
+  line-height: 0.8;
+  margin: 0;
+  white-space: nowrap;
+  display: flex;
+  flex-wrap: nowrap;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+  .DefilementLogiciels .scroller {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 2rem;
+    display: flex;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    color: var(--beigeBackground);
   }
-  to {
-    transform: rotate(360deg);
+
+  .DefilementLogiciels span {
+    display: block;
+    margin-right: 30px;
   }
+
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
 
-.card {
-  padding: 1em;
-}
+
+
 
