@@ -28,7 +28,7 @@
   }
   
   /************ POPUP ***************/
-  .PopupOverlay {
+  .Popup {
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
     background: rgba(0,0,0,0.5);
@@ -45,7 +45,7 @@
     border-radius: 20px;
     padding: 2rem;
     width: 60vw;
-    max-width: 600px;
+    max-width: 1200px;
     max-height: 90vh;
     display: flex;
     flex-direction: column;
@@ -64,6 +64,22 @@
     flex-direction: row;
     justify-content: space-between;
     height: 100%;
+
+    Button {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      color: var(--bleuAccent);
+      transition: color 0.3s;
+      
+      &:hover {
+        color: var(--bleuClair);
+      }
+    }
     }
   
   .PopupProjetMain {
