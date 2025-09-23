@@ -58,13 +58,15 @@
 } */
 
 .BubbleText {
+  -webkit-text-stroke: 1.5px var(--brunPrincipal); /* width and color */
   margin: 0;
   text-align: left;
   font-weight: 100;
   font-size: 11rem;
-  color: var(--brunPrincipal);
+  color: var(--beigeBackground);
   letter-spacing: 0.05em;
   line-height: 10rem;
+  text-shadow: 9px 4px var(--brunPrincipal);
 
     .hoverText {
     transition:
@@ -83,6 +85,8 @@
     .hoverText:has(+ .hoverText:hover) {
         color: #fc6436;
     }
+
+    
 }
 
 .FlechePlus {

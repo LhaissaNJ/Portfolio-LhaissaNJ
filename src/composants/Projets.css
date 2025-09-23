@@ -1,66 +1,63 @@
 .SectionProjets {
-  gap: 1.5rem;
-  min-height: 40vh;
   display: flex;
   align-items: center;
   justify-content: center;
+
+  gap: 1.5rem;
+  padding: 2.5rem;
+  min-height: 40vh;
   position: relative;
 
   .CarrouselProjets {
-  display: flex;
-  gap: 2rem;
-  overflow-x: auto;
-  padding: 5rem 0;
-  width: 80vw;
-  -ms-overflow-style: none;   
-  scrollbar-width: none;
-  
-  .ProjetCarte {
-    min-width: 25rem;
-    height: 25rem;
-    background: var(--BeigeClairBackground, #f7f7f7);
-    border: 0.2rem solid;
-    border-radius: 2rem;
     display: flex;
-    align-items: center;
     justify-content: center;
-    cursor: pointer;
+
+    gap: 2rem;
+    width: 80vw;
+    -ms-overflow-style: none;
+    
+    .ProjetBoite {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: aqua;
+      width: 70vw;
+      height: 30vh;
     }
-
-  .ProjetCarte:hover { }
   }
-
-/************ POPUP ***************/
+  
+  /************ POPUP ***************/
   .PopupOverlay {
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
     background: rgba(0,0,0,0.5);
-    z-index: 1000;
+    z-index: 9999;
     display: flex;
     align-items: center;
     justify-content: center;
-    animation: fadeInPopup 0.5s;
-
-  @keyframes fadeInPopup {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    animation: fadeInPopup 0.3s ease-out;
   }
-  
+
   .PopupProjet {
-    border: 0.2rem solid var(--bleuAccent);
+    border: 2px solid var(--bleuAccent);
     background: #fff;
-    border-radius: 2rem;
+    border-radius: 20px;
     padding: 2rem;
     width: 60vw;
+    max-width: 600px;
     max-height: 90vh;
     display: flex;
     flex-direction: column;
-    animation: popupGrow 0.3s;
-  
+    animation: popupGrow 0.3s ease-out;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    position: relative;
+  }
+
   @keyframes popupGrow {
-    from { transform: scale(0.95); opacity: 0; }
+    from { transform: scale(0.9); opacity: 0; }
     to { transform: scale(1); opacity: 1; }
-    }
+  }
   
   .PopupProjetContent {
     display: flex;
@@ -82,7 +79,6 @@
     border-radius: 1rem;
     padding: 2rem;
     }
-    }
   }
-}
+
 
