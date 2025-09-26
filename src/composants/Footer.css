@@ -10,10 +10,10 @@
     .InfosContact {
     text-align: left;
     font-family: "Outfit", sans-serif;
-    
+
         p {
-        margin: 1rem 0;
-        font-size: 1.3rem;
+            margin: 1rem 0;
+            font-size: 1.3rem;
         }
     }
     
@@ -22,7 +22,6 @@
     display: flex;
     justify-content: center;
     gap: 2rem;
-
     }
 
     .Sociaux svg {

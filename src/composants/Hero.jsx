@@ -1,11 +1,11 @@
-import { useState } from 'react'
-import './Hero.css'
-import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
+import { useState, useRef } from "react"
+import "./Hero.css"
+import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import { motion } from "framer-motion";
 
-function BubbleText() {
+function PrenomTexte() {
   return (
-    <h1 className="BubbleText">
+    <h1 className="PrenomTexte">
       {"Lhaissa Jérôme".split("").map((char, idx) => (
         <span className="hoverText" key={idx}>
           {char}
@@ -14,27 +14,31 @@ function BubbleText() {
     </h1>
   );
 }
-function Hero() {
+
+function Hero(){
+  const refSection = useRef(null);
+
+    const scrollSection = () => {
+    if (targetRef.current) {
+      refSection.current.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+
   return (
     <>
-    <div className='SectionHero'>
-      {/* <nav className="Menu">
-        <ul>
-          <li className="MenuItem">Accueil</li>
-          <li className="MenuItem">Projets</li>
-          <li className="MenuItem">Contact</li>
-        </ul>
-      </nav> */}
-      <div className='HeroContenu'>
+
+    <div className="SectionHero">
+      <div className="HeroContenu">
         <div className="HeroTextes">
-          <h2>Bonjour, je m'appelle</h2> 
-          <BubbleText />
-          <p>Créer des expériences digitales simples, efficaces et esthétiques, c'est ma spécialité. Découvrez mon travail ! </p>
+          <h2>Bonjour, je m"appelle</h2> 
+          <PrenomTexte />
+          <p>Créer des expériences digitales simples, efficaces et esthétiques, c"est ma spécialité. Découvrez mon travail ! </p>
         </div>
           <motion.button
-            className='FlechePlus'
+            className="FlechePlus"
             whileHover={{ scale: 1.3 }}
             whileTap={{ scale: 0.95 }}>
+            
             <KeyboardArrowDownIcon />
           </motion.button>
       </div>

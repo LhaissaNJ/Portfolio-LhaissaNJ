@@ -21,7 +21,7 @@
 .curseur.clique {
   width: 48px;
   height: 48px;
-    border: 3px solid var(--bleuAccent);
+  border: 3px solid var(--bleuAccent);
   background: rgba(0, 150, 255, 0.28);
   border-width: 3px;
 }

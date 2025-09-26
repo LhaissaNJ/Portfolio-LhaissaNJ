@@ -1,6 +1,5 @@
 #root {
   max-width: 2180px;
-  /* padding: 2rem; */
   text-align: center;
 }
 
@@ -17,7 +16,7 @@
   white-space: nowrap;
   display: flex;
   flex-wrap: nowrap;
-}
+  }
 
   .DefilementLogiciels .scroller {
     font-weight: 600;
