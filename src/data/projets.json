@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "titre": "Lily",
+    "description": "L'histoire de Lily est l'aventure d’une petite fille qui vise à retrouver un ballon de couleur vive dans son monde sans couleur. Lors d’une journée comme les autres, elle remarque un objet volant bien différent de ce qu’elle a l’habitude de voir. Ainsi, elle va parcourir un long chemin extérieur montagneux avec quelques forêts afin de retrouver ce ballon. Le ballon en question représentera en fait sa raison de vivre et lorsqu’elle le trouvera, le monde sombre et triste prendra couleur et elle trouvera enfin sa paix.",
+    "media": ["videos/lily.mp4"],
+    "mediaType": "video",
+    "icones": ["SiAdobeaftereffects", "SiAdobephotoshop"]
+  },
+  {
+    "id": 2,
+    "titre": "Wasteland",
+    "description": "Description du projet 2",
+    "media": ["images/wasteland1.jpg", "images/wasteland2.jpg", "images/wasteland3.jpg"],
+    "mediaType": "image",
+    "icones": []
+  },
+  {
+    "id": 3,
+    "titre": "Daisy",
+    "description": "Description du projet 3",
+    "media": ["images/daisy1.jpg", "images/daisy2.jpg", "images/daisy3.jpg"],
+    "mediaType": "image",
+    "icones": []
+  },
+  {
+    "id": 4,
+    "titre": "Liste de tâches",
+    "description": "Description du projet 4",
+    "media": ["images/liste1.jpg", "images/liste2.jpg", "images/liste3.jpg"],
+    "mediaType": "image",
+    "icones": []
+  },
+  {
+    "id": 5,
+    "titre": "Souliers magiques",
+    "description": "Description du projet 5",
+    "media": ["videos/souliers.mp4", "images/souliers1.jpg", "images/souliers2.jpg", "images/souliers3.jpg"],
+    "mediaType": "mixed",
+    "icones": ["SiAdobephotoshop"]
+  },
+  {
+    "id": 6,
+    "titre": "CouvreFeu",
+    "description": "Description du projet 6",
+    "media": ["videos/couvrefeu.mp4"],
+    "mediaType": "video",
+    "icones": ["SiAdobeaftereffects"]
+  }
+]

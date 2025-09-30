@@ -1,8 +1,18 @@
 
-  @keyframes popupGrow {
-    from { transform: scale(0.9); opacity: 0; }
-    to { transform: scale(1); opacity: 1; }
+  @keyframes slideFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
   }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.Slide {
+  animation: slideFadeIn 0.4s ease-out;
+}
 
   #SectionProjets {
   display: flex;
@@ -10,9 +20,9 @@
   justify-content: center;
 
   gap: 0.5rem;
-  padding: 2.5rem;
+  padding: 4rem 2.5rem;
   min-height: 40vh;
-  position: relative;
+  
 
   .FlecheCarrousel{
     cursor: pointer;
@@ -37,7 +47,7 @@
       border: 2px solid var(--brunPrincipal);
       background: var(--beigeFonceBackground);
       width: 70vw;
-      height: 30vh;
+      height: 35vh;
       transition: box-shadow 0.5s ease;
     }
     .ProjetBoite:hover {
@@ -45,69 +55,8 @@
       transition: box-shadow 0.5s ease;
     }
   }
-  
-  /************ POPUP ***************/
-  .Popup {
-    position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(0,0,0,0.5);
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: fadeInPopup 0.3s ease-out;
-  }
 
-  .PopupProjet {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    background: #fff;
-    padding: 3.5rem 2rem 2rem 2rem;
-    width: 60vw;
-    max-width: 1200px;
-    max-height: 90vh;
-    animation: popupGrow 0.3s ease-out;
-    border: 2px solid var(--bleuAccent);
-    box-shadow: 1rem 1rem 0 var(--bleuAccent);
-  }
 
-  .PopupProjetContent {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    height: 100%;
-
-    Button {
-      background: none;
-      border: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      color: var(--bleuAccent);
-      transition: color 0.3s;
-      
-      &:hover {
-        color: var(--bleuClair);
-      }
-    }
-    .PopupProjetMain {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      }
-    
-    .PopupProjetDescription {
-      width: 35%;
-      height: 25rem;
-      background: var(--bleuAccent);
-      border-radius: 1rem;
-      padding: 2rem;
-      }
-    }
-  
   }
 
 

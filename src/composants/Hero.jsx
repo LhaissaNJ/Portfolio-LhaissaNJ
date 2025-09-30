@@ -1,7 +1,7 @@
 import { useState, useRef } from "react"
 import "./Hero.css"
-import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import { motion } from "framer-motion";
+import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 
 function PrenomTexte() {
   return (
@@ -16,29 +16,28 @@ function PrenomTexte() {
 }
 
 function Hero(){
-  const refSection = useRef(null);
-
     const scrollSection = () => {
-    if (targetRef.current) {
-      refSection.current.scrollIntoView({ behavior: "smooth", block: "center" });
+    const section = document.getElementById("SectionProjets")
+      if (section) {
+        section.scrollIntoView({ behavior: "smooth", block: "start" })
+      }
     }
-  }
 
   return (
     <>
-
     <div className="SectionHero">
       <div className="HeroContenu">
         <div className="HeroTextes">
           <h2>Bonjour, je m"appelle</h2> 
           <PrenomTexte />
-          <p>Créer des expériences digitales simples, efficaces et esthétiques, c"est ma spécialité. Découvrez mon travail ! </p>
+          <p>Créer des expériences digitales simples, efficaces et esthétiques, c'est ma spécialité. Découvrez mon travail ! </p>
         </div>
           <motion.button
             className="FlechePlus"
             whileHover={{ scale: 1.3 }}
-            whileTap={{ scale: 0.95 }}>
-            
+            whileTap={{ scale: 0.95 }}
+            onClick={scrollSection}>
+    
             <KeyboardArrowDownIcon />
           </motion.button>
       </div>
@@ -46,6 +45,6 @@ function Hero(){
     </>
   );
 }
+ export default Hero;
 
-export default Hero;
 

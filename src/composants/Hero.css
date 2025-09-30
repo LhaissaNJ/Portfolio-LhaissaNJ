@@ -8,8 +8,6 @@
     .PrenomTexte {
       -webkit-text-stroke: 2px var(--brunPrincipal); /* width and color */
       margin: 0;
-      text-align: left;
-      font-weight: 100;
       font-size: 11rem;
       font-family: "Bebas Neue", sans-serif;
       color: var(--beigeBackground);
@@ -36,7 +34,6 @@
         }
     }
 }
-
 
 .FlechePlus {
   margin-bottom: 3rem;

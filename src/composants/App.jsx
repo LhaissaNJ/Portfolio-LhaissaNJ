@@ -1,6 +1,5 @@
 import { useState, useRef } from "react"
 import "./App.css"
-import Curseur from "./Curseur"
 import Projets from "./Projets"
 import Footer from "./Footer"
 import Hero from "./Hero"
@@ -37,8 +36,8 @@ function DefilementLogiciels({ children, baseVelocity = 100 }) {
 }
 
 function App() {
-  return (<>
-      <Curseur />
+  return (
+    <>
       <Hero />
       <div className="NomsLogiciels">
           <DefilementLogiciels baseVelocity={-2.5}>Photoshop &nbsp; Illustrator &nbsp; Figma &nbsp; Premiere Pro &nbsp; After Effects</DefilementLogiciels>
