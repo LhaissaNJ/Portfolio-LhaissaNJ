@@ -2,42 +2,42 @@
   {
     "id": 1,
     "titre": "Lily",
-    "description": "L'histoire de Lily est l'aventure d’une petite fille qui vise à retrouver un ballon de couleur vive dans son monde sans couleur. Lors d’une journée comme les autres, elle remarque un objet volant bien différent de ce qu’elle a l’habitude de voir. Ainsi, elle va parcourir un long chemin extérieur montagneux avec quelques forêts afin de retrouver ce ballon. Le ballon en question représentera en fait sa raison de vivre et lorsqu’elle le trouvera, le monde sombre et triste prendra couleur et elle trouvera enfin sa paix.",
-    "media": ["videos/lily.mp4"],
-    "mediaType": "video",
+    "description": "L'histoire de Lily est un mini-film créé à l'aide de logiciels adobe de création sur l'aventure d’une petite fille qui vise à retrouver un ballon de couleur vive dans son monde sans couleur. Lors d’une journée comme les autres, elle remarque un objet volant bien différent de ce qu’elle a l’habitude de voir. Ainsi, elle va parcourir un long chemin extérieur montagneux avec quelques forêts afin de retrouver ce ballon. Le ballon en question représentera en fait sa raison de vivre et lorsqu’elle le trouvera, le monde sombre et triste prendra couleur et elle trouvera enfin sa paix.",
+    "media": ["videos/Lily-film.mp4"],
+    "mediaType": "videos",
     "icones": ["SiAdobeaftereffects", "SiAdobephotoshop"]
   },
   {
     "id": 2,
-    "titre": "Wasteland",
-    "description": "Description du projet 2",
-    "media": ["images/wasteland1.jpg", "images/wasteland2.jpg", "images/wasteland3.jpg"],
+    "titre": "Daisy",
+    "description": "Ce projet est une proposition de jeu de plateformes imaginée pour sensibiliser à la gestion des déchets et à leurs impacts sur l’environnement. Le joueur incarne une plante qui lutte pour survivre dans des environnements pollués, chaque niveau représentant un pays fortement producteur de déchets. À travers des obstacles inspirés d’objets difficiles à décomposer et une progression de plus en plus complexe, l’expérience illustre les dangers de la pollution tout en offrant un défi ludique. Ce jeu se veut à la fois éducatif et divertissant, une invitation à réfléchir à nos habitudes de consommation tout en s’amusant.",
+    "media": ["images/Daisy_1.png"],
     "mediaType": "image",
-    "icones": []
+    "icones": ["SiAdobeillustrator"]
   },
   {
     "id": 3,
-    "titre": "Daisy",
-    "description": "Description du projet 3",
-    "media": ["images/daisy1.jpg", "images/daisy2.jpg", "images/daisy3.jpg"],
+    "titre": "Wastelands",
+    "description": "La proposition du jeu Wastelands est la suite du projet Daisy. Réalisé en équipe, son objectif est simple : sensibiliser le monde à l’importance du recyclage et aux conséquences d’une mauvaise gestion des déchets. À travers différents mini‑jeux et une expérience de gestion interactive, le joueur découvre comment ses choix influencent directement l’avenir de sa ville. Chaque geste compte : trier, réutiliser, recycler… Peu à peu, la ville polluée et saturée peut redevenir un espace sain et propre. ",
+    "media": ["images/Wastelands_1.png"],
     "mediaType": "image",
-    "icones": []
+    "icones": ["SiAdobeillustrator", "SiAdobephotoshop"]
   },
   {
     "id": 4,
-    "titre": "Liste de tâches",
-    "description": "Description du projet 4",
-    "media": ["images/liste1.jpg", "images/liste2.jpg", "images/liste3.jpg"],
+    "titre": "Les mensonges de l'homme",
+    "description": "Réalisé entièrement à l’aide de pinceaux numériques et de polices importées, ce projet illustre l’histoire d’Isaac, un jeune homme prisonnier de ses propres mensonges dans un monde où il est impossible de mentir. En manipulant son entourage et en façonnant une vie fictive, il s’enferme peu à peu dans ses illusions, jusqu’à ne plus distinguer la vérité de ses inventions. L’œuvre interroge : qui est réellement victime ? Les autres… ou Isaac lui‑même ?",
+    "media": ["images/LesMensongesDeLhomme.png"],
     "mediaType": "image",
-    "icones": []
+    "icones": ["SiAdobephotoshop"]
   },
   {
     "id": 5,
     "titre": "Souliers magiques",
     "description": "Description du projet 5",
-    "media": ["videos/souliers.mp4", "images/souliers1.jpg", "images/souliers2.jpg", "images/souliers3.jpg"],
-    "mediaType": "mixed",
-    "icones": ["SiAdobephotoshop"]
+    "media": ["videos/souliers.mp4"],
+    "mediaType": "image",
+    "icones": ["SiAutodeskMaya"]
   },
   {
     "id": 6,
@@ -45,6 +45,6 @@
     "description": "Description du projet 6",
     "media": ["videos/couvrefeu.mp4"],
     "mediaType": "video",
-    "icones": ["SiAdobeaftereffects"]
+    "icones": ["PiFileCSharp", "SiUnity", "SiAdobePhotoshop"]
   }
 ]

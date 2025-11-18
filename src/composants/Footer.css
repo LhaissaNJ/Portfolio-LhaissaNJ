@@ -1,5 +1,5 @@
 
-.SectionFooter {
+.section_footer {
     height: 15vh;
     text-align: center;
     display: flex;
@@ -7,9 +7,9 @@
     align-items: center;
     margin: 1.5rem 3rem;
 
-    .InfosContact {
-    text-align: left;
-    font-family: "Outfit", sans-serif;
+    .infos_contact {
+        text-align: left;
+        font-family: "Outfit", sans-serif;
 
         p {
             margin: 1rem 0;
@@ -17,24 +17,22 @@
         }
     }
     
-    .Sociaux {
-    margin: 1rem 0;
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
+    .sociaux {
+        margin: 1rem 0;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+
+        svg {
+            fill: var(--brunPrincipal);
+            transition: 0.3s fill;
+
+            &:hover {
+                fill: var(--orange_accent);
+                transition: 0.3s fill;
+            }
+        }
     }
-
-    .Sociaux svg {
-    fill: var(--brunPrincipal);
-    transition: 0.3s fill;
-    }
-
-    .Sociaux svg:hover {
-    fill: var(--orangeAccent);
-    transition: 0.3s fill;
-    }
-
-
 }
 
 

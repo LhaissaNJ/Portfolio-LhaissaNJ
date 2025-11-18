@@ -1,56 +1,65 @@
-.HeroTextes{
-  margin: 7rem 3rem 0rem 3rem;
-  text-align: left;
+.section_hero {	
+	.hero_contenu {
+		.hero_textes {
+			margin: 7rem 3rem 0rem 3rem;
+			text-align: left;
 
-    p {
-      font-size: 1.1rem;
-    }
-    .PrenomTexte {
-      -webkit-text-stroke: 2px var(--brunPrincipal); /* width and color */
-      margin: 0;
-      font-size: 11rem;
-      font-family: "Bebas Neue", sans-serif;
-      color: var(--beigeBackground);
-      letter-spacing: 0.05em;
-      line-height: 10rem;
-      text-shadow: 9px 4px var(--brunPrincipal);
-    
-        .hoverText {
-        transition:
-            0.35s font-weight,
-            0.35s color;
-        }
-        .hoverText:hover {
-            color: #f68d6e;
-        }
-        .hoverText:hover + .hoverText {
-            color: #fc6436;
-        }
-        .hoverText:hover + .hoverText + .hoverText {
-            font-weight: 300;
-        }
-        .hoverText:has(+ .hoverText:hover) {
-            color: #fc6436;
-        }
-    }
+			p {
+				font-size: 1.1rem;
+			}
+
+			.prenomTexte {
+				-webkit-text-stroke: 2px var(--brunPrincipal); /* width and color */
+				margin: 0;
+				font-size: 11rem;
+				font-family: "Bebas Neue", sans-serif;
+				color: var(--beigeBackground);
+				letter-spacing: 0.05em;
+				line-height: 10rem;
+				text-shadow: 9px 4px var(--brunPrincipal);
+				
+				.prenomTexte_hover {
+					transition: 0.35s font-weight, 0.35s color;
+
+					&:hover {
+						color: var(--orangePale_accent);
+					}
+
+					&:hover + .prenomTexte_hover {
+						color: var(--orange_accent);
+					}
+
+					&:hover + .prenomTexte_hover + .prenomTexte_hover {
+						font-weight: 300;
+					}
+				}
+
+				.prenomTexte_hover:has(+ .prenomTexte_hover:hover) {
+						color: var(--orange_accent);
+				}
+			}
+		}
+
+		.flecheProchain {
+			margin-bottom: 3rem;
+			color: var(--brunPrincipal);
+			background: none;
+			border: none;
+			transition: 0.3s color;
+
+			&:hover {
+				color: var(--orange_accent);
+				cursor: pointer;
+				transition: 0.3s color;
+			}
+
+			&:active {
+				color: var(--turquoise_accent);
+			}
+
+			svg {
+				font-size: 9rem;
+			}
+		}
+	}
 }
-
-.FlechePlus {
-  margin-bottom: 3rem;
-  color: var(--brunPrincipal);
-  background: none;
-  border: none;
-  transition: 0.3s color;
-
-  svg {
-    font-size: 9rem;
-  }
-  }
-    .FlechePlus:hover {
-        color: var(--orangeAccent);
-        cursor: pointer;
-        transition: 0.3s color;
-    }
-    .FlechePlus:active {
-        color: var(--bleuAccent);
-    }

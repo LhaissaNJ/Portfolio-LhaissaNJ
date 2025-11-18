@@ -1,74 +1,106 @@
+.popup {
+	position: fixed;
+	top: 0; left: 0; right: 0; bottom: 0;
+	background: rgba(0,0,0,0.5);
+	z-index: 9999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	animation: fadeInPopup 0.3s ease-out;
 
-  @keyframes popupGrow {
-    from { transform: scale(0.9); opacity: 0; }
-    to { transform: scale(1); opacity: 1; }
-  }
+	.popup_projet {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		background: #fff;
+		padding: 4rem 2rem 2rem 2rem;
+		width: 60vw;
+		max-width: 1200px;
+		max-height: 90vh;
+		animation: popupGrow 0.3s ease-out;
+		border: 2px solid var(--brunPrincipal);
+		box-shadow: 1rem 1rem 0 var(--brunPrincipal);
 
-  .PopupProjet {
-    position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(0,0,0,0.5);
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: fadeInPopup 0.3s ease-out;
-  }
+		Button {
+			position: absolute;
+			top: 1.2rem; right: 1rem;
+			cursor: pointer;
+			border: none;
+			background: none;
+			color: var(--brunPrincipal);
+			transition: color 2s ease-in-out;
 
-.PopupProjetContenu {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    height: 100%;
+			&:hover {
+				transition: color 2s ease-in-out;
+			}
+			
+			svg {
+				font-size: 2rem;
+			}
+		}
+		
+		.popup_projet_contenu {
+			display: flex;
+			flex-direction: row;
+			gap: 1.5rem;
+			justify-content: space-around;
+			height: 100%;
 
-    Button {
-      background: none;
-      border: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      color: var(--bleuAccent);
-      transition: color 0.3s;
-      
-      &:hover {
-        color: var(--bleuClair);
-      }
-    }
-    .PopupProjetMain {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      }
-    
-    .PopupProjetDescription {
-      display: flex;
-      justify-content: space-evenly;
-      flex-direction: column;
-      width: 35%;
-      height: 25rem;
-      background: var(--bleuAccent);
-      border-radius: 1rem;
-      padding: 1.5rem;
+			.popup_projet_media {
+				display: flex;
+				align-items: center;
+				justify-content: center;
 
-      h2 {
-        margin: 0;
-      }
+				video {
+					height: 25vh;
+					width: 30vw;
+				}
 
-      p {
-        font-size: clamp(0.7rem, 0.575rem + 0.333vw, 1.2rem);
-        text-align: justify;
-      }
+				img {
+					max-height: 25rem;
+					max-width: 19rem;
+				}
+			}
 
-      .Logiciels {
-        display: flex;
-        flex-direction: row;
-        gap: 1rem;
-        font-size: 2.5rem;
-      }
-      }
-    }
-  
+			.popup_projet_details {
+				display: flex;
+				justify-content: space-evenly;
+				flex-direction: column;
+				width: 35%;
+				height: 25rem;
+				background: var(--turquoise_accent);
+				border-radius: 1rem;
+				padding: 2rem;
 
+				h2 {
+					margin: 0;
+				}
+
+				p {
+					font-size: clamp(0.7rem, 0.575rem + 0.333vw, 1.2rem);
+					text-align: justify;
+				}
+
+				.logiciels_icones {
+					display: flex;
+					flex-direction: row;
+					gap: 1rem;
+					font-size: 2.5rem;
+				}
+			}
+
+			@media screen and (max-width: 850px) {
+				.popup_projet_contenu {
+					flex-direction: column;
+				}
+			}
+		}
+	}
+}
+
+/**** Animations ****/
+	@keyframes popupGrow {
+		from { transform: scale(0.9); opacity: 0; }
+		to { transform: scale(1); opacity: 1; }
+	}
 

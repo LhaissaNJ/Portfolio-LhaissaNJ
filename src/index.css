@@ -1,32 +1,38 @@
+/***** Importation des polices *****/
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Anton+SC&family=Bebas+Neue&family=Outfit:wght@100..900&family=Space+Grotesk:wght@300..700&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap');
 
 :root {
-  font-family: "Outfit", sans-serif;
-  color: #3d2314;
-  background-color: #ead8c2;
-  padding: 1.5rem;
+/***** Variables de couleurs *****/
+    --beigeBackground: #ead8c2;
+    --beigeFonceBackground: #C7AE8F;
+    --brunPrincipal: #3d2314;
+    --brunSecondaire: #6f4e37;
+    --orange_accent: #F53900;
+    --orangePale_accent: #f68d6e;
+    --turquoise_accent: #11cda8a1;
+    --turquoiseFonce_accent: #037971;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  scroll-behavior: smooth;
+    font-family: "Outfit", sans-serif;
+    color: var(--brunPrincipal);
+    background-color: var(--beigeBackground);
+    padding: 1.5rem;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
 }
 
-body {
-  /* COULEURS */
-  --beigeBackground: #ead8c2;
-  --beigeFonceBackground: #C7AE8F;
-  --brunPrincipal: #3d2314;
-  --brunSecondaire: #6f4e37;
-  --orangeAccent: #F53900;
-  --bleuAccent: #33B8FF;
-
-  min-width: 250px;
-  min-height: 100vh;
-  border: var(--brunSecondaire) 0.19rem solid;
-  box-shadow: #e9d5bb 0 0.5rem 1rem;
-  border-radius: 1.5rem;
+/***** Styles généraux *****/
+:root {
+    body {
+        min-width: 250px;
+        min-height: 100vh;
+        border: var(--brunSecondaire) 0.19rem solid;
+        box-shadow: var(--beigeBackground) 0 0.5rem 1rem;
+        border-radius: 1.5rem;
+    }
 }
 

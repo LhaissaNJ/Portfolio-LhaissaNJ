@@ -4,10 +4,10 @@ import Projets from "./Projets"
 import Footer from "./Footer"
 import Hero from "./Hero"
 import {
-  motion,
-  useTransform,
-  useMotionValue,
-  useAnimationFrame
+	motion,
+	useTransform,
+	useMotionValue,
+	useAnimationFrame
 } from "framer-motion";
 import { wrap } from "@motionone/utils";
 
@@ -26,10 +26,10 @@ function DefilementLogiciels({ children, baseVelocity = 100 }) {
   return (
     <div className="DefilementLogiciels">
       <motion.div className="scroller" style={{ x }}>
-        <span>{children} </span>
-        <span>{children} </span>
-        <span>{children} </span>
-        <span>{children} </span>
+		<span>{children} </span>
+		<span>{children} </span>
+		<span>{children} </span>
+		<span>{children} </span>
       </motion.div>
     </div>
   );
@@ -44,7 +44,7 @@ function App() {
       </div>
       <Projets />
         <div className="NomsLogiciels">
-          <DefilementLogiciels baseVelocity={2.5}>React &nbsp; CSS &nbsp; HTML &nbsp; JavaScript &nbsp; C#  </DefilementLogiciels>
+          <DefilementLogiciels baseVelocity={2.5}>React &nbsp; CSS &nbsp; HTML &nbsp; JavaScript &nbsp; C#</DefilementLogiciels>
         </div>
       <Footer />
     </>

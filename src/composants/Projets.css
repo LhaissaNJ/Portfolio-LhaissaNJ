@@ -1,62 +1,40 @@
 
-  @keyframes slideFadeIn {
-  from {
-    opacity: 0;
-    transform: translateX(50px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
+.section_projets {
+    padding: 3rem;
+    min-height: 40vh;
 
-.Slide {
-  animation: slideFadeIn 0.4s ease-out;
-}
+    .projets_contenu {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+        width: 100%;
 
-  #SectionProjets {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+        .projet_item {
+            width: 20vw;
+            height: 25vh;
+            padding: 1.5rem;
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 2px solid var(--brunPrincipal);
+            background: var(--turquoise_accent);
+            transition: box-shadow 0.5s ease, transform 0.5s ease;
+            cursor: pointer;
 
-  gap: 0.5rem;
-  padding: 4rem 2.5rem;
-  min-height: 40vh;
-  
+            h3 {
+                font-size: 2rem;
+            }
 
-  .FlecheCarrousel{
-    cursor: pointer;
-    color: var(--brunSecondaire);
-    transform: scale(1.7);
-  }
+            &:hover {
+                transform: translateX(-12px);
+                box-shadow: 1rem 1rem 0 var(--brunPrincipal);
+                transition: box-shadow 0.5s ease, transform 0.5s ease;
+            }
 
-  .CarrouselProjets {
-    display: flex;
-    justify-content: center;
-
-    gap: 2rem;
-    width: 80vw;
-    -ms-overflow-style: none;
-    
-    .ProjetBoite {
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      border: 2px solid var(--brunPrincipal);
-      background: var(--beigeFonceBackground);
-      width: 70vw;
-      height: 35vh;
-      transition: box-shadow 0.5s ease;
+        }
     }
-    .ProjetBoite:hover {
-      box-shadow: 8px 7px var(--brunSecondaire);
-      transition: box-shadow 0.5s ease;
-    }
-  }
-
-
-  }
+}
 
 

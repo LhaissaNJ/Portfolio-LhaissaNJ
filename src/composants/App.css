@@ -3,37 +3,35 @@
 }
 
 .NomsLogiciels {
-  background: var(--brunPrincipal);
-  padding: 2rem 0;
-  
-  
-  .DefilementLogiciels {
-  overflow: hidden;
-  letter-spacing: -2px;
-  line-height: 0.8;
-  margin: 0;
-  white-space: nowrap;
-  display: flex;
-  flex-wrap: nowrap;
-  }
+	background: var(--brunPrincipal);
+	padding: 2rem 0;
+	
+	
+	.DefilementLogiciels {
+		overflow: hidden;
+		letter-spacing: -2px;
+		line-height: 0.8;
+		margin: 0;
+		white-space: nowrap;
+		display: flex;
+		flex-wrap: nowrap;
+		
+		.scroller {
+			font-weight: 600;
+			text-transform: uppercase;
+			font-size: 2rem;
+			display: flex;
+			white-space: nowrap;
+			flex-wrap: nowrap;
+			color: var(--beigeBackground);
+		}
 
-  .DefilementLogiciels .scroller {
-    font-weight: 600;
-    text-transform: uppercase;
-    font-size: 2rem;
-    display: flex;
-    white-space: nowrap;
-    flex-wrap: nowrap;
-    color: var(--beigeBackground);
-  }
-
-  .DefilementLogiciels span {
-    display: block;
-    margin-right: 30px;
-  }
-
+		span {
+			display: block;
+			margin-right: 30px;
+		}
+	}
 }
-
 
 
 

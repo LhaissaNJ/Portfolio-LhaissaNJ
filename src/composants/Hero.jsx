@@ -5,9 +5,9 @@ import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 
 function PrenomTexte() {
   return (
-    <h1 className="PrenomTexte">
+    <h1 className="prenomTexte">
       {"Lhaissa Jérôme".split("").map((char, idx) => (
-        <span className="hoverText" key={idx}>
+        <span className="prenomTexte_hover" key={idx}>
           {char}
         </span>
       ))}
@@ -17,7 +17,7 @@ function PrenomTexte() {
 
 function Hero(){
     const scrollSection = () => {
-    const section = document.getElementById("SectionProjets")
+    const section = document.getElementById("section_projets")
       if (section) {
         section.scrollIntoView({ behavior: "smooth", block: "start" })
       }
@@ -25,15 +25,15 @@ function Hero(){
 
   return (
     <>
-    <div className="SectionHero">
-      <div className="HeroContenu">
-        <div className="HeroTextes">
-          <h2>Bonjour, je m"appelle</h2> 
+    <div className="section_hero">
+      <div className="hero_contenu">
+        <div className="hero_textes">
+          <h2>Bonjour, je m'appelle</h2> 
           <PrenomTexte />
           <p>Créer des expériences digitales simples, efficaces et esthétiques, c'est ma spécialité. Découvrez mon travail ! </p>
         </div>
           <motion.button
-            className="FlechePlus"
+            className="flecheProchain"
             whileHover={{ scale: 1.3 }}
             whileTap={{ scale: 0.95 }}
             onClick={scrollSection}>
@@ -45,6 +45,6 @@ function Hero(){
     </>
   );
 }
- export default Hero;
+export default Hero;
 
 
